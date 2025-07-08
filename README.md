@@ -1,3 +1,11 @@
+[![CI](https://github.com/smerck/game/actions/workflows/ci.yml/badge.svg)](https://github.com/smerck/game/actions/workflows/ci.yml)
+
+---
+
+> **Note:** This application was created thoughtfully with Claude at the guidance of @smerck.
+
+---
+
 # Pac-Man Game
 
 A simple Pac-Man game built with HTML5 Canvas and JavaScript that you can play in your web browser!
@@ -45,6 +53,6 @@ A simple Pac-Man game built with HTML5 Canvas and JavaScript that you can play i
 
 ## Getting Started
 
-Simply open `index.html` in any modern web browser and start playing! No installation or setup required.
+run `make` to start the application in your web browser.
 
 Enjoy your Pac-Man adventure! 🟡👻 
